@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="sambasku-v2.svg" alt="SambasKu" width="160" />
+</p>
+
 # worker
 
 Job operasional SambasKu yang dijalankan lewat **GitHub Actions** (manual),
